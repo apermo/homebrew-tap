@@ -5,13 +5,13 @@
 class ApermoSurf < Formula
   desc "Project-contextual link navigation from the terminal"
   homepage "https://github.com/apermo/apermo-surf"
-  version "0.3.1"
+  version "0.3.2"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/apermo/apermo-surf/releases/download/v0.3.1/apermo-surf_0.3.1_darwin_amd64.tar.gz"
-      sha256 "0b1b8f7e149a5cfc01459d7f36a58f3a9683b5e594b1d818044554ca2dfe5956"
+      url "https://github.com/apermo/apermo-surf/releases/download/v0.3.2/apermo-surf_0.3.2_darwin_amd64.tar.gz"
+      sha256 "f0bb38a65808fc10be4c868d18cbf9a065db17d92dfdba16d0ac2aea9eb71a66"
 
       define_method(:install) do
         bin.install "apermo-surf"
@@ -19,8 +19,8 @@ class ApermoSurf < Formula
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/apermo/apermo-surf/releases/download/v0.3.1/apermo-surf_0.3.1_darwin_arm64.tar.gz"
-      sha256 "96955b0a7acc9896cd7d0b65c272fa2f445c7dbb969d703e72733039c45f1c30"
+      url "https://github.com/apermo/apermo-surf/releases/download/v0.3.2/apermo-surf_0.3.2_darwin_arm64.tar.gz"
+      sha256 "b63f8e93f76c1f21769da6748a013dd8d1a5cf3c9277b9b9ba5ca2d8343599fa"
 
       define_method(:install) do
         bin.install "apermo-surf"
@@ -31,16 +31,16 @@ class ApermoSurf < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/apermo/apermo-surf/releases/download/v0.3.1/apermo-surf_0.3.1_linux_amd64.tar.gz"
-      sha256 "4663f3832dddbe6641e3660acea04d4bd150e107e25086a2af995497fee53e1a"
+      url "https://github.com/apermo/apermo-surf/releases/download/v0.3.2/apermo-surf_0.3.2_linux_amd64.tar.gz"
+      sha256 "8cdebed19d3d018e8299d3827881a3d1b4c52aa0fb387cb5e58486e4d16b8a80"
       define_method(:install) do
         bin.install "apermo-surf"
         bin.install_symlink "apermo-surf" => "surf"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/apermo/apermo-surf/releases/download/v0.3.1/apermo-surf_0.3.1_linux_arm64.tar.gz"
-      sha256 "9c66e2ac212906c09e441003b4e9e6fa2087fafa5b9cb6d91f0daee74a942711"
+      url "https://github.com/apermo/apermo-surf/releases/download/v0.3.2/apermo-surf_0.3.2_linux_arm64.tar.gz"
+      sha256 "6160df06e0927816413e457e400f9e7888d97102ef5a547dd11d05e3107644ef"
       define_method(:install) do
         bin.install "apermo-surf"
         bin.install_symlink "apermo-surf" => "surf"
